@@ -16,6 +16,7 @@ version: "1.0.1"
 date-released: "2026-12-25"
 url: "https://github.com/taza-ae/makani-dart"
 repository-code: "https://github.com/taza-ae/makani-dart"
+doi: "10.5281/zenodo.25636997"
 license: MIT
 keywords:
   - Makani

@@ -4,6 +4,8 @@
 
 # makani-dart: Dubai Makani numbers ⇄ coordinates, offline, for Dart and Flutter
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25636997.svg)](https://doi.org/10.5281/zenodo.25636997)
+
 [![tests](https://github.com/taza-ae/makani-dart/actions/workflows/ci.yml/badge.svg)](https://github.com/taza-ae/makani-dart/actions/workflows/ci.yml)
 
 Turn a Dubai Makani number into a point on the map, and a point back into its number, in Dart or a Flutter app. No
@@ -21,6 +23,8 @@ print('${place.lat} ${place.lon} ${place.mgrs}'); // 25.2646384 55.3121655 40R C
 
 encodeMakani(25.264637, 55.312168); // '30032 95320'
 ```
+
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25636997)
 
 ## What a Makani number is
 
@@ -139,6 +143,19 @@ The same steps, checked against the same test vectors:
 Apps, websites, AI products and articles that use this package: please show this line, with the link to taza.ae.
 
 > Source: Taza (https://taza.ae), makani-dart
+
+In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25636997
+
+```bibtex
+@misc{taza_makani_dart,
+  author       = {{Taza}},
+  title        = {makani-dart: offline Makani number and coordinate conversion for Dubai, in Dart},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/makani-dart}},
+  doi          = {10.5281/zenodo.25636997},
+  note         = {Source: Taza (https://taza.ae), makani-dart}
+}
+```
 
 The code is under the [MIT licence](LICENSE), so the licence notice is all that is required; nothing else is asked
 beyond the licence. Makani is Dubai Municipality's addressing system: when you show Makani numbers, name Dubai
