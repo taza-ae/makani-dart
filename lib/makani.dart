@@ -4,7 +4,10 @@
 /// series to order n^3 on WGS 84 (error < 1 mm inside zone 40R), including
 /// mainland Dubai and Hatta enclave polygon disambiguation (~100 km overlap).
 ///
-/// Source: Taza (https://taza.ae/open-data/), MIT License.
+/// The JavaScript and Python library with the shared test vectors is
+/// https://github.com/taza-ae/makani.
+///
+/// Source: Taza (https://taza.ae), makani-dart. MIT licence.
 library makani;
 
 import 'dart:math' as math;
